@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+
+    <string name="affirmation1">I am strong.</string>
+    <string name="affirmation2">I believe in myself.</string>
+    <string name="affirmation3">I am capable of achieving my goals.</string>
+    <string name="affirmation4">I learn from my mistakes.</string>
+    <string name="affirmation5">I am growing every day.</string>
+    <string name="affirmation6">I am confident.</string>
+    <string name="affirmation7">I am positive.</string>
+    <string name="affirmation8">I am grateful.</string>
+    <string name="affirmation9">I trust myself.</string>
+    <string name="affirmation10">I am successful.</string>
+</resources>
